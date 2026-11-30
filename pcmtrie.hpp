@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: BSD-3-Clause
+// Copyright (c) 2026, Magnus Röös
+//
 // pcmtrie.hpp – popcount-compressed multibit trie with a map-like API.
 //
 //   pcmt::Map<std::uint64_t, std::uint32_t> m;
